@@ -1,0 +1,14 @@
+# macOS system files
+.DS_Store
+
+# R temporary/session files
+.RData
+.Rhistory
+.Rapp.history
+
+# RStudio project folders
+.Rproj.user/
+
+# Other optional ignores
+*.rds
+*.log

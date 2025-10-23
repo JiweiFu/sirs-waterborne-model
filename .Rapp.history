@@ -1,6 +1,0 @@
-load("/Users/justin/Desktop/model_fitting_assigment/model1.rds")
-load("/Users/justin/Desktop/model_fitting_assigment/question8.rds")
-fit <- readRDS("/Users/justin/Desktop/model_fitting_assigment/question8.rds")
-fit
-load("/Users/justin/Desktop/model_fitting_assigment/model1.rds")
-load("/Users/justin/Desktop/model_fitting_assigment/The Baseline model without water.rds")
